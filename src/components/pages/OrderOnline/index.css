@@ -1,0 +1,64 @@
+.order-online {
+  padding: 2rem 0;
+}
+
+.order-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.order-header h2 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.order-description {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #666;
+}
+
+.delivery-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.info-card {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f8f8f8;
+  border-radius: 8px;
+}
+
+.info-card svg {
+  color: #495e57;
+  margin-bottom: 1rem;
+}
+
+.info-card h3 {
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.popular-items {
+  margin-bottom: 3rem;
+}
+
+.popular-items h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.order-cta {
+  text-align: center;
+  padding: 2rem 0;
+}
+
+@media (max-width: 768px) {
+  .delivery-info {
+    grid-template-columns: 1fr;
+  }
+}
